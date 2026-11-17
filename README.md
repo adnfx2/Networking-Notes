@@ -1,2 +1,4 @@
 ## Networking notes
-	nn
+
+ [] 1.7 Better subnetting calculation
+
